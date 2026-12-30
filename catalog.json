@@ -53,6 +53,15 @@
    "path": "ibnmajah.json.gz",
    "bytes": 1465934,
    "sha256": "5df91f8d093f17add8de2613a8854d7d1a5259618303061352040c68816d98d6"
+  },
+  {
+   "id": "ibn-kathir",
+   "name": "تفسير ابن كثير",
+   "about": "",
+   "kind": "tafsir",
+   "path": "ibn-kathir.json.gz",
+   "bytes": 4052350,
+   "sha256": "83b525ae65ad0b473220cafc801b43f7c0b14c0f9b5f5d60ba5345fe53afb519"
   }
  ]
 }
