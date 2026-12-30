@@ -3,7 +3,7 @@
   {
    "id": "bukhari",
    "name": "صحيح البخاري",
-   "about": "بدون المكرر",
+   "about": "الحديث مع أبوابه",
    "kind": "hadith",
    "path": "bukhari.json.gz",
    "bytes": 1838495,
@@ -12,7 +12,7 @@
   {
    "id": "muslim",
    "name": "صحيح مسلم",
-   "about": "بدون المكرر",
+   "about": "الحديث مع أبوابه",
    "kind": "hadith",
    "path": "muslim.json.gz",
    "bytes": 1451589,
