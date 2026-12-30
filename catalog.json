@@ -17,6 +17,42 @@
    "path": "muslim.json.gz",
    "bytes": 1451589,
    "sha256": "eb84f2478e925b4e52df793f26d62316673416fd25a34edc2a89c20dcc887423"
+  },
+  {
+   "id": "abudawud",
+   "name": "سنن أبي داود",
+   "about": "مع حاشية السندي",
+   "kind": "hadith",
+   "path": "abudawud.json.gz",
+   "bytes": 1580891,
+   "sha256": "1b7b23cfe2224df3fec780071a633644eb47f67226103d86cc6054ff43987cd5"
+  },
+  {
+   "id": "tirmidhi",
+   "name": "سنن الترمذي",
+   "about": "مع حاشية السندي",
+   "kind": "hadith",
+   "path": "tirmidhi.json.gz",
+   "bytes": 1316552,
+   "sha256": "e64dde0f610e7060ba1ced7bc9ae1e8e35df93959828bee29d5ee3c43cbd73d4"
+  },
+  {
+   "id": "nasai",
+   "name": "سنن النسائي",
+   "about": "مع حاشية السندي",
+   "kind": "hadith",
+   "path": "nasai.json.gz",
+   "bytes": 1512495,
+   "sha256": "de8c2a2ee3a45f8ebf16845a98bb05c8ce14efa6ff03768144c5319e639672d0"
+  },
+  {
+   "id": "ibnmajah",
+   "name": "سنن ابن ماجه",
+   "about": "مع حاشية السندي",
+   "kind": "hadith",
+   "path": "ibnmajah.json.gz",
+   "bytes": 1465934,
+   "sha256": "5df91f8d093f17add8de2613a8854d7d1a5259618303061352040c68816d98d6"
   }
  ]
 }
