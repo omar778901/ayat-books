@@ -1,0 +1,22 @@
+{
+ "books": [
+  {
+   "id": "bukhari",
+   "name": "صحيح البخاري",
+   "about": "بدون المكرر",
+   "kind": "hadith",
+   "path": "bukhari.json.gz",
+   "bytes": 1838495,
+   "sha256": "c0f377d4e49ec4b882fc78587f0a02d9df7adcc997a0282e01d40e6888859097"
+  },
+  {
+   "id": "muslim",
+   "name": "صحيح مسلم",
+   "about": "بدون المكرر",
+   "kind": "hadith",
+   "path": "muslim.json.gz",
+   "bytes": 1451589,
+   "sha256": "eb84f2478e925b4e52df793f26d62316673416fd25a34edc2a89c20dcc887423"
+  }
+ ]
+}
